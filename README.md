@@ -1,6 +1,5 @@
 # Xây dựng hệ thống mô phỏng SOC
 
-Báo cáo cuối kỳ, Khoa Công nghệ Thông tin 2, Học viện Công nghệ Bưu chính Viễn thông.
 
 Thu thập log truy cập web và phát hiện tấn công SQL Injection, Path Traversal, XSS bằng Nginx, Filebeat, Kafka, Elasticsearch và Graylog.
 
@@ -70,13 +69,9 @@ Cả ba kịch bản đều sinh được event trên Graylog.
 
 ## Nhóm thực hiện
 
-GVHD: Nguyễn Minh Hải
-
-| Họ tên | MSSV |
-|---|---|
-| Nguyễn Ngọc Hưng | N20DCAT024 |
-| Võ Thanh Phong | N20DCAT041 |
-| Bùi Đức Phú | N20DCAT042 |
-| Cao Hữu Quốc | N20DCAT046 |
-| Viên Ngọc Tân | N20DCAT051 |
-| Trần Ngô Gia Tự | N20DCAT055 |
+- Nguyễn Ngọc Hưng
+- Võ Thanh Phong
+- Bùi Đức Phú
+- Cao Hữu Quốc
+- Viên Ngọc Tân
+- Trần Ngô Gia Tự
